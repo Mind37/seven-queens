@@ -13,7 +13,7 @@ identifiers:
     value: "10.5281/zenodo.24911090"
     description: "Version 1.0.0"
 repository-code: "https://github.com/Mind37/seven-queens"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-06"
 keywords:
   - nonattacking queens

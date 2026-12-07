@@ -1,15 +1,11 @@
 # Seven nonattacking queens on an n × n board
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24911090.svg)](https://doi.org/10.5281/zenodo.24911090)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24911089.svg)](https://doi.org/10.5281/zenodo.24911089)
 
-Archived at Zenodo: version 1.0.0 is [10.5281/zenodo.24911090](https://doi.org/10.5281/zenodo.24911090); all versions
-are [10.5281/zenodo.24911089](https://doi.org/10.5281/zenodo.24911089).
+Archived at Zenodo: [10.5281/zenodo.24911089](https://doi.org/10.5281/zenodo.24911089) always resolves to the latest
+version. Version 1.0.0 is [10.5281/zenodo.24911090](https://doi.org/10.5281/zenodo.24911090).
 
-Code and data for the paper *The generating function for seven nonattacking queens* (Bill Parker, Mind37, 2026). It
-contains the programs and run outputs behind the result that the number a₇(n) of ways to place seven mutually
-nonattacking queens on an n × n board has generating function P(z)/D(z) with deg D = 197. So the least order of a
-linear recurrence with constant coefficients for a₇(n) is 197, as conjectured by Václav Kotěšovec in 2010
-(OEIS A178721).
+The paper itself is in [`paper/seven-queens-paper.pdf`](paper/seven-queens-paper.pdf).
 
 ## Check the result in a second
 
@@ -30,6 +26,7 @@ the method, the two engines and the paper establish.
 
 | Path | What it is |
 |---|---|
+| `paper/seven-queens-paper.pdf` | The paper. |
 | `cpp/route_b_cpp_v3.cpp` | The main engine (C++17, GMP). It produced the published result. |
 | `cpp/route_b_cpp_v4.cpp` | A later two-stage version of the same engine: the same symbolic stages, each denominator expanded once. About 33 times faster on q = 7, with identical coefficients. Its run carries the full arithmetic audit at the certified length. |
 | `python/` | The independent second implementation in Python, with exact rational arithmetic and no cones. It shares no code with the C++ engines. `run_q7_python.py` is the driver; the other three files are its library. |
@@ -105,7 +102,7 @@ QUEENS_Q=5 python3 python/run_q7_python.py run 4 && QUEENS_Q=5 python3 python/ru
 ## License and citation
 
 Code: MIT License (see `LICENSE`). Data files: the results are released under CC BY 4.0. `checks/oeis_A178721.txt`
-is from the OEIS (CC BY-SA 4.0).
+is from the OEIS (CC BY-SA 4.0). The paper in `paper/` is © 2026 Bill Parker; it is included so the archive is self-contained.
 
 If you use this, please cite the paper and this archive (see `CITATION.cff`).
 
