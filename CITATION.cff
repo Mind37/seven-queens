@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Seven nonattacking queens: code and data"
+authors:
+  - family-names: Parker
+    given-names: Bill
+    affiliation: Mind37
+type: software
+license: MIT
+repository-code: "https://github.com/Mind37/seven-queens"
+version: "1.0.0"
+date-released: "2026-12-06"
+keywords:
+  - nonattacking queens
+  - generating function
+  - linear recurrence
+  - Ehrhart quasipolynomial
+  - MacMahon partition analysis
+  - OEIS A178721

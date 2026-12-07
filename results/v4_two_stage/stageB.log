@@ -1,0 +1,17 @@
+=== Route B v4 Stage B: q=7, 1 Stage A run(s), 71 spill files, total_flats=1763663 ===
+  merged: 2037534 denominators, 42540099 nonzero terms (4.91677s)
+  bound: max_d=58, deg(D_full)=2457, max_excess=901, B=3358, M=3423
+  CRT check: 2*C(M^2,7) has 154 bits < product of primes (305 bits)
+  expansion: 55.2428s on 8 threads, peak rss=0.601929GB
+  wrote coefficients a_7(0..3422) to a_q7_M3423.txt
+  max_d=58, deg(D_full)=2457, max_excess=901
+  a_7(0..9) = [0, 0, 0, 0, 0, 0, 0, 40, 3192, 119180]  (backtracking match=TRUE)
+  AUDIT: i128 overflows=0, int16 exponent wraps=0, negative-exponent terms=0  (clean)
+  [RIGOROUS MODE] M=3423 >= deg(D_full)+max_excess+1=3359!
+  Before reduction: deg(D)=2457, deg(P)=2456 (tail zeros verified: 966 terms!)
+
+=== q = 7 FINAL RESULT (60.5507s) ===
+  REDUCED deg(D) = 197, deg(P) = 196
+  cyclotomic exponents: {1: 15, 2: 10, 3: 8, 4: 6, 5: 6, 6: 4, 7: 4, 8: 4, 9: 2, 10: 2, 11: 2, 12: 2, 13: 2}
+  modular coprimality witnesses (m: (p_m, r_m, P(r_m) mod p_m)):
+    {1: (17, 1, 9), 2: (11, 10, 4), 3: (13, 3, 4), 4: (13, 5, 11), 5: (11, 3, 3), 6: (7, 5, 5), 7: (29, 7, 18), 8: (17, 2, 11), 9: (19, 4, 11), 10: (11, 6, 7), 11: (23, 2, 22), 12: (13, 2, 10), 13: (53, 10, 6)}

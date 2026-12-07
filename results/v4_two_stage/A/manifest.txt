@@ -1,0 +1,2 @@
+V4A 7 694 0 694 1763663 0 0 64
+seconds 336.553 enum 131.685 blocks 940.619 omega 848.365 grouping 447.02 spill 60.5892
