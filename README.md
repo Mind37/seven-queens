@@ -1,5 +1,10 @@
 # Seven nonattacking queens on an n × n board
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24911090.svg)](https://doi.org/10.5281/zenodo.24911090)
+
+Archived at Zenodo: version 1.0.0 is [10.5281/zenodo.24911090](https://doi.org/10.5281/zenodo.24911090); all versions
+are [10.5281/zenodo.24911089](https://doi.org/10.5281/zenodo.24911089).
+
 Code and data for the paper *The generating function for seven nonattacking queens* (Bill Parker, Mind37, 2026). It
 contains the programs and run outputs behind the result that the number a₇(n) of ways to place seven mutually
 nonattacking queens on an n × n board has generating function P(z)/D(z) with deg D = 197. So the least order of a
