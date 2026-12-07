@@ -55,8 +55,8 @@ the method, the two engines and the paper establish.
 - **Section 6** (from G(x, y) to the counting series): `omega_ge0_and_eq0_in_t`, and the stream or finalize
   functions that assemble A(z).
 - **Section 7** (certified denominator, coefficients, coprimality):
-  - the D_full bound (Lemma 2), CRT and the tail-zero check: `finalize_and_report`;
-  - the witnesses (Lemma 3): `find_modular_witness` in C++ and `find_modular_coprimality_witness` in Python.
+  - the D_full bound (Lemma 3), CRT and the tail-zero check: `finalize_and_report`;
+  - the witnesses (Lemma 4): `find_modular_witness` in C++ and `find_modular_coprimality_witness` in Python.
 - **Section 8** (computation and verification): the logs in `results/`.
 
 ## Build and run

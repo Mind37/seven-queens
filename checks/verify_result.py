@@ -5,12 +5,12 @@
 Reads results/queens7.json (P, D, the cyclotomic exponents of D, the witnesses), results/a_q7_M3360.txt (the
 engine's coefficients a(0..3359)) and checks/oeis_A178721.txt, then checks:
 
-  1. D is the product of the stated cyclotomic powers, and has degree 197.
+  1. D = (1 - x)^15 * prod_{m >= 2} Phi_m^e over the stated exponents (so D(0) = 1), of degree 197.
   2. deg P < deg D, and the power series of P/D equals a(0..3359) term for term.
   3. a(1..20) equal the terms listed in OEIS A178721 (direct counts by others).
   4. a(n) for n <= 9 equal a direct backtracking count (independent of everything else here).
   5. For every factor Phi_m of D, the witness (p, r, v) has Phi_m(r) = 0 mod p and P(r) = v != 0 mod p, so Phi_m
-     does not divide P (Lemma 3 of the paper). With 1 this shows P/D is in lowest terms, so the least order of a
+     does not divide P (Lemma 4 of the paper). With 1 this shows P/D is in lowest terms, so the least order of a
      linear recurrence for a(n) is 197 (Lemma 1).
 
 What this does not check: that a(0..3359) are the true counts beyond the directly counted ones. That is the
@@ -109,9 +109,9 @@ def main():
     prod = [1]
     for m, e in sorted(exps.items()):
         for _ in range(e):
-            prod = poly_mul(prod, cyclotomic(m))
-    ok1 = prod == D or [-c for c in prod] == D
-    print(f"1. D = product of Phi_m^e over {dict(sorted(exps.items()))}: {ok1}; deg D = {len(D) - 1}")
+            prod = poly_mul(prod, [1, -1] if m == 1 else cyclotomic(m))  # (1 - x) = -Phi_1, so that D(0) = 1
+    ok1 = prod == D and D[0] == 1
+    print(f"1. D = (1-x)^{exps[1]} * prod Phi_m^e over {dict(sorted(exps.items()))}, D(0) = 1: {ok1}; deg D = {len(D) - 1}")
 
     # 2. Series of P/D equals the engine's coefficients.
     s = series(P, D, len(a))
