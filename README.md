@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24911089.svg)](https://doi.org/10.5281/zenodo.24911089)
 
 Archived at Zenodo: [10.5281/zenodo.24911089](https://doi.org/10.5281/zenodo.24911089) always resolves to the latest
-version. Version 1.0.2 revises the paper (background, a board figure, the period corollary and layout); code and
+version. Version 1.0.2, [10.5281/zenodo.24991811](https://doi.org/10.5281/zenodo.24991811), revises the paper (background, a board figure, the period corollary and layout); code and
 data are unchanged. Version 1.0.1, which first included the paper, is [10.5281/zenodo.24911623](https://doi.org/10.5281/zenodo.24911623); version 1.0.0 is [10.5281/zenodo.24911090](https://doi.org/10.5281/zenodo.24911090).
 
 The paper itself is in [`paper/seven-queens-paper.pdf`](paper/seven-queens-paper.pdf).
